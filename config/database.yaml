@@ -1,0 +1,29 @@
+database:
+  host: localhost
+  port: 5432
+  database: crm_db
+  username: postgres
+  password: password
+  
+data_sources:
+  customer_data: "data/raw/customers.csv"
+  transaction_data: "data/raw/transactions.csv"
+  product_data: "data/raw/products.csv"
+  
+staging_tables:
+  - stg_customers
+  - stg_transactions
+  - stg_products
+  
+dimension_tables:
+  - dim_customer
+  - dim_product
+  - dim_date
+  
+fact_tables:
+  - fact_sales
+  - fact_customer_behavior
+
+etl_schedule:
+  frequency: "daily"  # daily, weekly, monthly
+  time: "02:00"       # HH:MM format
