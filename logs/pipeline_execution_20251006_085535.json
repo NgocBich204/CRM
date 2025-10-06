@@ -1,0 +1,112 @@
+{
+  "pipeline_config": {
+    "pipeline": {
+      "name": "CRM Data Warehouse Pipeline",
+      "description": "Tự động hóa xây dựng data warehouse cho hệ thống CRM phân tích dữ liệu khách hàng",
+      "version": "1.0.0",
+      "steps": [
+        "extract_data",
+        "load_staging",
+        "build_dimensions",
+        "build_facts",
+        "data_quality_check"
+      ],
+      "schedule": {
+        "frequency": "daily",
+        "time": "02:00",
+        "timezone": "Asia/Ho_Chi_Minh"
+      },
+      "notifications": {
+        "on_success": true,
+        "on_failure": true,
+        "email": "admin@company.com",
+        "slack_webhook": ""
+      },
+      "retry": {
+        "max_attempts": 3,
+        "delay_seconds": 300
+      }
+    },
+    "data_quality": {
+      "checks": [
+        "row_count_validation",
+        "null_check",
+        "duplicate_check",
+        "referential_integrity",
+        "data_freshness"
+      ],
+      "thresholds": {
+        "max_null_percentage": 10,
+        "max_duplicate_percentage": 5,
+        "min_row_count": 1,
+        "max_data_age_hours": 24
+      },
+      "critical_tables": [
+        "fact_sales",
+        "dim_customer",
+        "dim_product"
+      ]
+    },
+    "performance": {
+      "batch_size": 10000,
+      "parallel_processing": true,
+      "memory_limit_mb": 2048
+    },
+    "backup": {
+      "enabled": true,
+      "retention_days": 30,
+      "backup_path": "data/backups"
+    }
+  },
+  "execution_log": [
+    {
+      "timestamp": "2025-10-06T08:55:34.894642",
+      "step": "EXTRACT_DATA",
+      "status": "SUCCESS",
+      "message": "Extracted 4 data sources",
+      "duration_seconds": 0.059566,
+      "row_count": 21
+    },
+    {
+      "timestamp": "2025-10-06T08:55:35.027521",
+      "step": "LOAD_STAGING",
+      "status": "SUCCESS",
+      "message": "Loaded 4 staging tables",
+      "duration_seconds": 0.132697,
+      "row_count": 21
+    },
+    {
+      "timestamp": "2025-10-06T08:55:35.308890",
+      "step": "BUILD_DIMENSIONS",
+      "status": "SUCCESS",
+      "message": "Built 6 dimensions",
+      "duration_seconds": 0.281114,
+      "row_count": 4040
+    },
+    {
+      "timestamp": "2025-10-06T08:55:35.488511",
+      "step": "BUILD_FACTS",
+      "status": "SUCCESS",
+      "message": "Built 4 fact tables",
+      "duration_seconds": 0.179271,
+      "row_count": 18
+    },
+    {
+      "timestamp": "2025-10-06T08:55:35.583857",
+      "step": "DATA_QUALITY_CHECK",
+      "status": "SUCCESS",
+      "message": "All quality checks passed",
+      "duration_seconds": 0.095068,
+      "row_count": 0
+    }
+  ],
+  "summary": {
+    "total_steps": 5,
+    "successful_steps": 5,
+    "failed_steps": 0,
+    "warning_steps": 0,
+    "total_duration_seconds": 0.747716,
+    "total_rows_processed": 4100,
+    "pipeline_status": "SUCCESS"
+  }
+}

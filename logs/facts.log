@@ -1,0 +1,17 @@
+2025-10-06 08:53:52,130 - facts.fact_builder - ERROR - Error looking up dim_date: 'surrogate_key'
+2025-10-06 08:53:52,189 - facts.fact_builder - ERROR - Error looking up dim_date: 'surrogate_key'
+2025-10-06 08:53:52,214 - facts.fact_builder - INFO - Successfully built fact fact_sales with 6 rows
+2025-10-06 08:53:52,216 - facts.fact_builder - ERROR - Error building fact fact_customer_monthly: 'year'
+2025-10-06 08:53:52,221 - facts.fact_builder - ERROR - Error building fact fact_product_performance: 'year'
+2025-10-06 08:54:17,685 - facts.fact_builder - INFO - Successfully built fact fact_sales with 6 rows
+2025-10-06 08:54:17,692 - facts.fact_builder - ERROR - Error building fact fact_customer_monthly: cannot insert customer_key, already exists
+2025-10-06 08:54:17,694 - facts.fact_builder - ERROR - Error building fact fact_product_performance: "Column(s) ['DISTINCT customer_key'] do not exist"
+2025-10-06 08:54:54,401 - facts.fact_builder - INFO - Successfully built fact fact_sales with 6 rows
+2025-10-06 08:54:54,413 - facts.fact_builder - ERROR - Error building fact fact_customer_monthly: cannot insert customer_key, already exists
+2025-10-06 08:54:54,439 - facts.fact_builder - INFO - Successfully built fact fact_product_performance with 5 rows
+2025-10-06 08:55:16,547 - facts.fact_builder - INFO - Successfully built fact fact_sales with 6 rows
+2025-10-06 08:55:16,558 - facts.fact_builder - ERROR - Error building fact fact_customer_monthly: cannot insert customer_key, already exists
+2025-10-06 08:55:16,586 - facts.fact_builder - INFO - Successfully built fact fact_product_performance with 5 rows
+2025-10-06 08:55:35,406 - facts.fact_builder - INFO - Successfully built fact fact_sales with 6 rows
+2025-10-06 08:55:35,438 - facts.fact_builder - INFO - Successfully built fact fact_customer_monthly with 4 rows
+2025-10-06 08:55:35,476 - facts.fact_builder - INFO - Successfully built fact fact_product_performance with 5 rows

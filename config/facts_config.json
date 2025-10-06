@@ -1,0 +1,66 @@
+{
+  "facts": {
+    "fact_sales": {
+      "source_table": "stg_order_items",
+      "grain": "order_line",
+      "description": "Fact table chính cho sales transactions",
+      "dimensions": {
+        "customer_key": {
+          "dimension": "dim_customer",
+          "business_key": "customer_id", 
+          "lookup_column": "customer_id"
+        },
+        "product_key": {
+          "dimension": "dim_product",
+          "business_key": "product_id",
+          "lookup_column": "product_id"
+        },
+        "order_date_key": {
+          "dimension": "dim_date",
+          "business_key": "date_key",
+          "lookup_column": "order_date",
+          "date_format": "%Y%m%d"
+        },
+        "ship_date_key": {
+          "dimension": "dim_date", 
+          "business_key": "date_key",
+          "lookup_column": "ship_date",
+          "date_format": "%Y%m%d"
+        }
+      },
+      "measures": [
+        "quantity", "unit_price", "discount_amount", "tax_amount"
+      ],
+      "calculated_measures": {
+        "line_total": "quantity * unit_price",
+        "net_amount": "line_total - discount_amount", 
+        "gross_amount": "net_amount + tax_amount"
+      }
+    },
+    "fact_customer_monthly": {
+      "type": "aggregate",
+      "source_table": "fact_sales",
+      "grain": "customer_monthly",
+      "description": "Monthly aggregated customer metrics",
+      "group_by": ["customer_key", "year", "month"],
+      "measures": {
+        "total_orders": "COUNT(quantity)",
+        "total_quantity": "SUM(quantity)",
+        "total_gross_amount": "SUM(gross_amount)"
+      }
+    },
+    "fact_product_performance": {
+      "type": "aggregate", 
+      "source_table": "fact_sales",
+      "grain": "product_monthly",
+      "description": "Monthly product performance metrics",
+      "group_by": ["product_key", "year", "month"],
+      "measures": {
+        "units_sold": "SUM(quantity)",
+        "revenue": "SUM(gross_amount)",
+        "total_discount_given": "SUM(discount_amount)",
+        "unique_customers": "COUNT(customer_key)"
+      }
+    }
+  }
+}

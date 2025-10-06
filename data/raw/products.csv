@@ -1,0 +1,6 @@
+product_id,product_name,category,subcategory,brand,price,cost,description,status
+101,Laptop Dell,Electronics,Computer,Dell,15000000,12000000,Laptop gaming,Active
+102,iPhone 14,Electronics,Phone,Apple,25000000,20000000,Smartphone cao cấp,Active
+103,Samsung TV,Electronics,TV,Samsung,12000000,9000000,Smart TV 55 inch,Active
+104,Nike Shoes,Fashion,Shoes,Nike,2500000,1500000,Giày thể thao,Active
+105,Adidas Shirt,Fashion,Clothing,Adidas,800000,400000,Áo thun thể thao,Active

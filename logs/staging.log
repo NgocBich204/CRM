@@ -1,0 +1,84 @@
+2025-10-06 08:52:57,163 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:52:57,165 - staging.staging_manager - INFO - Applied transformation: standardize_phone
+2025-10-06 08:52:57,170 - staging.staging_manager - INFO - Applied transformation: standardize_email
+2025-10-06 08:52:57,184 - staging.staging_manager - INFO - Created staging table stg_customers with 5 rows
+2025-10-06 08:52:57,195 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:52:57,207 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:52:57,220 - staging.staging_manager - INFO - Created staging table stg_orders with 5 rows
+2025-10-06 08:52:57,223 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:52:57,231 - staging.staging_manager - INFO - Applied transformation: standardize_categories
+2025-10-06 08:52:57,241 - staging.staging_manager - INFO - Created staging table stg_products with 5 rows
+2025-10-06 08:52:57,245 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:52:57,252 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:52:57,252 - staging.staging_manager - INFO - Applied transformation: calculate_totals
+2025-10-06 08:52:57,271 - staging.staging_manager - INFO - Created staging table stg_order_items with 6 rows
+2025-10-06 08:53:51,560 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:53:51,562 - staging.staging_manager - INFO - Applied transformation: standardize_phone
+2025-10-06 08:53:51,563 - staging.staging_manager - INFO - Applied transformation: standardize_email
+2025-10-06 08:53:51,588 - staging.staging_manager - INFO - Created staging table stg_customers with 5 rows
+2025-10-06 08:53:51,592 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:53:51,603 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:53:51,614 - staging.staging_manager - INFO - Created staging table stg_orders with 5 rows
+2025-10-06 08:53:51,616 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:53:51,619 - staging.staging_manager - INFO - Applied transformation: standardize_categories
+2025-10-06 08:53:51,640 - staging.staging_manager - INFO - Created staging table stg_products with 5 rows
+2025-10-06 08:53:51,643 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:53:51,649 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:53:51,650 - staging.staging_manager - INFO - Applied transformation: calculate_totals
+2025-10-06 08:53:51,667 - staging.staging_manager - INFO - Created staging table stg_order_items with 6 rows
+2025-10-06 08:54:17,336 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:54:17,338 - staging.staging_manager - INFO - Applied transformation: standardize_phone
+2025-10-06 08:54:17,339 - staging.staging_manager - INFO - Applied transformation: standardize_email
+2025-10-06 08:54:17,350 - staging.staging_manager - INFO - Created staging table stg_customers with 5 rows
+2025-10-06 08:54:17,353 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:54:17,358 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:54:17,366 - staging.staging_manager - INFO - Created staging table stg_orders with 5 rows
+2025-10-06 08:54:17,369 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:54:17,371 - staging.staging_manager - INFO - Applied transformation: standardize_categories
+2025-10-06 08:54:17,378 - staging.staging_manager - INFO - Created staging table stg_products with 5 rows
+2025-10-06 08:54:17,381 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:54:17,384 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:54:17,384 - staging.staging_manager - INFO - Applied transformation: calculate_totals
+2025-10-06 08:54:17,392 - staging.staging_manager - INFO - Created staging table stg_order_items with 6 rows
+2025-10-06 08:54:53,721 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:54:53,723 - staging.staging_manager - INFO - Applied transformation: standardize_phone
+2025-10-06 08:54:53,724 - staging.staging_manager - INFO - Applied transformation: standardize_email
+2025-10-06 08:54:53,743 - staging.staging_manager - INFO - Created staging table stg_customers with 5 rows
+2025-10-06 08:54:53,747 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:54:53,760 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:54:53,774 - staging.staging_manager - INFO - Created staging table stg_orders with 5 rows
+2025-10-06 08:54:53,788 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:54:53,794 - staging.staging_manager - INFO - Applied transformation: standardize_categories
+2025-10-06 08:54:53,806 - staging.staging_manager - INFO - Created staging table stg_products with 5 rows
+2025-10-06 08:54:53,809 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:54:53,819 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:54:53,820 - staging.staging_manager - INFO - Applied transformation: calculate_totals
+2025-10-06 08:54:53,871 - staging.staging_manager - INFO - Created staging table stg_order_items with 6 rows
+2025-10-06 08:55:15,977 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:55:15,983 - staging.staging_manager - INFO - Applied transformation: standardize_phone
+2025-10-06 08:55:15,984 - staging.staging_manager - INFO - Applied transformation: standardize_email
+2025-10-06 08:55:16,000 - staging.staging_manager - INFO - Created staging table stg_customers with 5 rows
+2025-10-06 08:55:16,005 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:55:16,017 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:55:16,029 - staging.staging_manager - INFO - Created staging table stg_orders with 5 rows
+2025-10-06 08:55:16,037 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:55:16,042 - staging.staging_manager - INFO - Applied transformation: standardize_categories
+2025-10-06 08:55:16,058 - staging.staging_manager - INFO - Created staging table stg_products with 5 rows
+2025-10-06 08:55:16,064 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:55:16,067 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:55:16,068 - staging.staging_manager - INFO - Applied transformation: calculate_totals
+2025-10-06 08:55:16,086 - staging.staging_manager - INFO - Created staging table stg_order_items with 6 rows
+2025-10-06 08:55:34,901 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:55:34,903 - staging.staging_manager - INFO - Applied transformation: standardize_phone
+2025-10-06 08:55:34,908 - staging.staging_manager - INFO - Applied transformation: standardize_email
+2025-10-06 08:55:34,926 - staging.staging_manager - INFO - Created staging table stg_customers with 5 rows
+2025-10-06 08:55:34,929 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:55:34,942 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:55:34,961 - staging.staging_manager - INFO - Created staging table stg_orders with 5 rows
+2025-10-06 08:55:34,967 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:55:34,974 - staging.staging_manager - INFO - Applied transformation: standardize_categories
+2025-10-06 08:55:34,990 - staging.staging_manager - INFO - Created staging table stg_products with 5 rows
+2025-10-06 08:55:34,995 - staging.staging_manager - INFO - Applied transformation: add_audit_columns
+2025-10-06 08:55:35,003 - staging.staging_manager - INFO - Applied transformation: parse_dates
+2025-10-06 08:55:35,004 - staging.staging_manager - INFO - Applied transformation: calculate_totals
+2025-10-06 08:55:35,020 - staging.staging_manager - INFO - Created staging table stg_order_items with 6 rows

@@ -1,0 +1,36 @@
+{
+  "data_sources": {
+    "customers": {
+      "file_path": "data/raw/customers.csv",
+      "file_type": "csv",
+      "encoding": "utf-8",
+      "delimiter": ",",
+      "primary_key": "customer_id",
+      "description": "Dữ liệu khách hàng CRM"
+    },
+    "orders": {
+      "file_path": "data/raw/orders.csv",
+      "file_type": "csv", 
+      "encoding": "utf-8",
+      "delimiter": ",",
+      "primary_key": "order_id",
+      "description": "Dữ liệu đơn hàng"
+    },
+    "products": {
+      "file_path": "data/raw/products.csv",
+      "file_type": "csv",
+      "encoding": "utf-8", 
+      "delimiter": ",",
+      "primary_key": "product_id",
+      "description": "Dữ liệu sản phẩm"
+    },
+    "order_items": {
+      "file_path": "data/raw/order_items.csv",
+      "file_type": "csv",
+      "encoding": "utf-8",
+      "delimiter": ",", 
+      "primary_key": "order_item_id",
+      "description": "Chi tiết đơn hàng"
+    }
+  }
+}

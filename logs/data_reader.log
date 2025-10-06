@@ -1,0 +1,78 @@
+2025-10-06 08:52:57,117 - data_reader.file_reader - INFO - Reading csv file: data/raw/customers.csv
+2025-10-06 08:52:57,121 - data_reader.file_reader - INFO - Successfully loaded 5 rows from customers
+2025-10-06 08:52:57,121 - data_reader.file_reader - INFO - Reading csv file: data/raw/orders.csv
+2025-10-06 08:52:57,123 - data_reader.file_reader - INFO - Successfully loaded 5 rows from orders
+2025-10-06 08:52:57,123 - data_reader.file_reader - INFO - Reading csv file: data/raw/products.csv
+2025-10-06 08:52:57,124 - data_reader.file_reader - INFO - Successfully loaded 5 rows from products
+2025-10-06 08:52:57,125 - data_reader.file_reader - INFO - Reading csv file: data/raw/order_items.csv
+2025-10-06 08:52:57,130 - data_reader.file_reader - INFO - Successfully loaded 6 rows from order_items
+2025-10-06 08:52:57,130 - data_reader.file_reader - INFO - Loaded 4 data sources successfully
+2025-10-06 08:52:57,140 - data_reader.file_reader - INFO - Cleaned data for customers
+2025-10-06 08:52:57,146 - data_reader.file_reader - INFO - Cleaned data for orders
+2025-10-06 08:52:57,159 - data_reader.file_reader - INFO - Cleaned data for products
+2025-10-06 08:52:57,161 - data_reader.file_reader - INFO - Cleaned data for order_items
+2025-10-06 08:53:51,503 - data_reader.file_reader - INFO - Reading csv file: data/raw/customers.csv
+2025-10-06 08:53:51,511 - data_reader.file_reader - INFO - Successfully loaded 5 rows from customers
+2025-10-06 08:53:51,512 - data_reader.file_reader - INFO - Reading csv file: data/raw/orders.csv
+2025-10-06 08:53:51,517 - data_reader.file_reader - INFO - Successfully loaded 5 rows from orders
+2025-10-06 08:53:51,518 - data_reader.file_reader - INFO - Reading csv file: data/raw/products.csv
+2025-10-06 08:53:51,519 - data_reader.file_reader - INFO - Successfully loaded 5 rows from products
+2025-10-06 08:53:51,520 - data_reader.file_reader - INFO - Reading csv file: data/raw/order_items.csv
+2025-10-06 08:53:51,521 - data_reader.file_reader - INFO - Successfully loaded 6 rows from order_items
+2025-10-06 08:53:51,526 - data_reader.file_reader - INFO - Loaded 4 data sources successfully
+2025-10-06 08:53:51,536 - data_reader.file_reader - INFO - Cleaned data for customers
+2025-10-06 08:53:51,543 - data_reader.file_reader - INFO - Cleaned data for orders
+2025-10-06 08:53:51,547 - data_reader.file_reader - INFO - Cleaned data for products
+2025-10-06 08:53:51,554 - data_reader.file_reader - INFO - Cleaned data for order_items
+2025-10-06 08:54:17,309 - data_reader.file_reader - INFO - Reading csv file: data/raw/customers.csv
+2025-10-06 08:54:17,313 - data_reader.file_reader - INFO - Successfully loaded 5 rows from customers
+2025-10-06 08:54:17,313 - data_reader.file_reader - INFO - Reading csv file: data/raw/orders.csv
+2025-10-06 08:54:17,314 - data_reader.file_reader - INFO - Successfully loaded 5 rows from orders
+2025-10-06 08:54:17,314 - data_reader.file_reader - INFO - Reading csv file: data/raw/products.csv
+2025-10-06 08:54:17,316 - data_reader.file_reader - INFO - Successfully loaded 5 rows from products
+2025-10-06 08:54:17,316 - data_reader.file_reader - INFO - Reading csv file: data/raw/order_items.csv
+2025-10-06 08:54:17,317 - data_reader.file_reader - INFO - Successfully loaded 6 rows from order_items
+2025-10-06 08:54:17,317 - data_reader.file_reader - INFO - Loaded 4 data sources successfully
+2025-10-06 08:54:17,323 - data_reader.file_reader - INFO - Cleaned data for customers
+2025-10-06 08:54:17,326 - data_reader.file_reader - INFO - Cleaned data for orders
+2025-10-06 08:54:17,330 - data_reader.file_reader - INFO - Cleaned data for products
+2025-10-06 08:54:17,333 - data_reader.file_reader - INFO - Cleaned data for order_items
+2025-10-06 08:54:53,697 - data_reader.file_reader - INFO - Reading csv file: data/raw/customers.csv
+2025-10-06 08:54:53,700 - data_reader.file_reader - INFO - Successfully loaded 5 rows from customers
+2025-10-06 08:54:53,700 - data_reader.file_reader - INFO - Reading csv file: data/raw/orders.csv
+2025-10-06 08:54:53,701 - data_reader.file_reader - INFO - Successfully loaded 5 rows from orders
+2025-10-06 08:54:53,702 - data_reader.file_reader - INFO - Reading csv file: data/raw/products.csv
+2025-10-06 08:54:53,703 - data_reader.file_reader - INFO - Successfully loaded 5 rows from products
+2025-10-06 08:54:53,703 - data_reader.file_reader - INFO - Reading csv file: data/raw/order_items.csv
+2025-10-06 08:54:53,704 - data_reader.file_reader - INFO - Successfully loaded 6 rows from order_items
+2025-10-06 08:54:53,704 - data_reader.file_reader - INFO - Loaded 4 data sources successfully
+2025-10-06 08:54:53,710 - data_reader.file_reader - INFO - Cleaned data for customers
+2025-10-06 08:54:53,712 - data_reader.file_reader - INFO - Cleaned data for orders
+2025-10-06 08:54:53,717 - data_reader.file_reader - INFO - Cleaned data for products
+2025-10-06 08:54:53,719 - data_reader.file_reader - INFO - Cleaned data for order_items
+2025-10-06 08:55:15,924 - data_reader.file_reader - INFO - Reading csv file: data/raw/customers.csv
+2025-10-06 08:55:15,936 - data_reader.file_reader - INFO - Successfully loaded 5 rows from customers
+2025-10-06 08:55:15,936 - data_reader.file_reader - INFO - Reading csv file: data/raw/orders.csv
+2025-10-06 08:55:15,938 - data_reader.file_reader - INFO - Successfully loaded 5 rows from orders
+2025-10-06 08:55:15,938 - data_reader.file_reader - INFO - Reading csv file: data/raw/products.csv
+2025-10-06 08:55:15,942 - data_reader.file_reader - INFO - Successfully loaded 5 rows from products
+2025-10-06 08:55:15,942 - data_reader.file_reader - INFO - Reading csv file: data/raw/order_items.csv
+2025-10-06 08:55:15,943 - data_reader.file_reader - INFO - Successfully loaded 6 rows from order_items
+2025-10-06 08:55:15,943 - data_reader.file_reader - INFO - Loaded 4 data sources successfully
+2025-10-06 08:55:15,958 - data_reader.file_reader - INFO - Cleaned data for customers
+2025-10-06 08:55:15,961 - data_reader.file_reader - INFO - Cleaned data for orders
+2025-10-06 08:55:15,968 - data_reader.file_reader - INFO - Cleaned data for products
+2025-10-06 08:55:15,975 - data_reader.file_reader - INFO - Cleaned data for order_items
+2025-10-06 08:55:34,835 - data_reader.file_reader - INFO - Reading csv file: data/raw/customers.csv
+2025-10-06 08:55:34,847 - data_reader.file_reader - INFO - Successfully loaded 5 rows from customers
+2025-10-06 08:55:34,847 - data_reader.file_reader - INFO - Reading csv file: data/raw/orders.csv
+2025-10-06 08:55:34,849 - data_reader.file_reader - INFO - Successfully loaded 5 rows from orders
+2025-10-06 08:55:34,849 - data_reader.file_reader - INFO - Reading csv file: data/raw/products.csv
+2025-10-06 08:55:34,855 - data_reader.file_reader - INFO - Successfully loaded 5 rows from products
+2025-10-06 08:55:34,855 - data_reader.file_reader - INFO - Reading csv file: data/raw/order_items.csv
+2025-10-06 08:55:34,856 - data_reader.file_reader - INFO - Successfully loaded 6 rows from order_items
+2025-10-06 08:55:34,856 - data_reader.file_reader - INFO - Loaded 4 data sources successfully
+2025-10-06 08:55:34,868 - data_reader.file_reader - INFO - Cleaned data for customers
+2025-10-06 08:55:34,877 - data_reader.file_reader - INFO - Cleaned data for orders
+2025-10-06 08:55:34,888 - data_reader.file_reader - INFO - Cleaned data for products
+2025-10-06 08:55:34,894 - data_reader.file_reader - INFO - Cleaned data for order_items

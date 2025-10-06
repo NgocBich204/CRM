@@ -1,0 +1,30 @@
+2025-10-06 08:52:57,287 - dimensions.dimension_builder - ERROR - Error building dimension dim_customer: Out of bounds nanosecond timestamp: 2999-12-31, at position 0
+2025-10-06 08:52:57,301 - dimensions.dimension_builder - ERROR - Error building dimension dim_product: Out of bounds nanosecond timestamp: 2999-12-31, at position 0
+2025-10-06 08:52:57,476 - dimensions.dimension_builder - INFO - Successfully built dimension dim_date with 4018 rows
+2025-10-06 08:52:57,492 - dimensions.dimension_builder - ERROR - Error building dimension dim_geography: duplicate column name: city
+2025-10-06 08:52:57,501 - dimensions.dimension_builder - ERROR - Error building dimension dim_product_category: cannot reindex on an axis with duplicate labels
+2025-10-06 08:53:51,702 - dimensions.dimension_builder - INFO - Successfully built dimension dim_customer with 5 rows
+2025-10-06 08:53:51,731 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product with 5 rows
+2025-10-06 08:53:51,940 - dimensions.dimension_builder - INFO - Successfully built dimension dim_date with 4018 rows
+2025-10-06 08:53:51,965 - dimensions.dimension_builder - INFO - Successfully built dimension dim_geography with 5 rows
+2025-10-06 08:53:51,988 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product_category with 2 rows
+2025-10-06 08:54:17,416 - dimensions.dimension_builder - INFO - Successfully built dimension dim_customer with 5 rows
+2025-10-06 08:54:17,435 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product with 5 rows
+2025-10-06 08:54:17,537 - dimensions.dimension_builder - INFO - Successfully built dimension dim_date with 4018 rows
+2025-10-06 08:54:17,552 - dimensions.dimension_builder - INFO - Successfully built dimension dim_geography with 5 rows
+2025-10-06 08:54:17,565 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product_category with 2 rows
+2025-10-06 08:54:53,928 - dimensions.dimension_builder - INFO - Successfully built dimension dim_customer with 5 rows
+2025-10-06 08:54:53,967 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product with 5 rows
+2025-10-06 08:54:54,188 - dimensions.dimension_builder - INFO - Successfully built dimension dim_date with 4018 rows
+2025-10-06 08:54:54,214 - dimensions.dimension_builder - INFO - Successfully built dimension dim_geography with 5 rows
+2025-10-06 08:54:54,248 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product_category with 2 rows
+2025-10-06 08:55:16,120 - dimensions.dimension_builder - INFO - Successfully built dimension dim_customer with 5 rows
+2025-10-06 08:55:16,156 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product with 5 rows
+2025-10-06 08:55:16,352 - dimensions.dimension_builder - INFO - Successfully built dimension dim_date with 4018 rows
+2025-10-06 08:55:16,380 - dimensions.dimension_builder - INFO - Successfully built dimension dim_geography with 5 rows
+2025-10-06 08:55:16,412 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product_category with 2 rows
+2025-10-06 08:55:35,057 - dimensions.dimension_builder - INFO - Successfully built dimension dim_customer with 5 rows
+2025-10-06 08:55:35,081 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product with 5 rows
+2025-10-06 08:55:35,232 - dimensions.dimension_builder - INFO - Successfully built dimension dim_date with 4018 rows
+2025-10-06 08:55:35,252 - dimensions.dimension_builder - INFO - Successfully built dimension dim_geography with 5 rows
+2025-10-06 08:55:35,270 - dimensions.dimension_builder - INFO - Successfully built dimension dim_product_category with 2 rows

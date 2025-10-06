@@ -1,0 +1,6 @@
+customer_id,customer_name,email,phone,address,city,country,customer_segment,registration_date
+1,Nguyen Van A,a@email.com,0901234567,123 ABC St,Ho Chi Minh,Vietnam,Premium,2023-01-15
+2,Tran Thi B,b@email.com,0912345678,456 DEF St,Ha Noi,Vietnam,Standard,2023-02-20
+3,Le Van C,c@email.com,0923456789,789 GHI St,Da Nang,Vietnam,Premium,2023-03-10
+4,Pham Thi D,d@email.com,0934567890,012 JKL St,Can Tho,Vietnam,Standard,2023-04-05
+5,Hoang Van E,e@email.com,0945678901,345 MNO St,Hai Phong,Vietnam,Basic,2023-05-12

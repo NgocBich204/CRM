@@ -1,0 +1,59 @@
+{
+  "pipeline": {
+    "name": "CRM Data Warehouse Pipeline",
+    "description": "Tự động hóa xây dựng data warehouse cho hệ thống CRM phân tích dữ liệu khách hàng",
+    "version": "1.0.0",
+    "steps": [
+      "extract_data",
+      "load_staging",
+      "build_dimensions", 
+      "build_facts",
+      "data_quality_check"
+    ],
+    "schedule": {
+      "frequency": "daily",
+      "time": "02:00",
+      "timezone": "Asia/Ho_Chi_Minh"
+    },
+    "notifications": {
+      "on_success": true,
+      "on_failure": true,
+      "email": "admin@company.com",
+      "slack_webhook": ""
+    },
+    "retry": {
+      "max_attempts": 3,
+      "delay_seconds": 300
+    }
+  },
+  "data_quality": {
+    "checks": [
+      "row_count_validation",
+      "null_check", 
+      "duplicate_check",
+      "referential_integrity",
+      "data_freshness"
+    ],
+    "thresholds": {
+      "max_null_percentage": 10,
+      "max_duplicate_percentage": 5,
+      "min_row_count": 1,
+      "max_data_age_hours": 24
+    },
+    "critical_tables": [
+      "fact_sales",
+      "dim_customer",
+      "dim_product"
+    ]
+  },
+  "performance": {
+    "batch_size": 10000,
+    "parallel_processing": true,
+    "memory_limit_mb": 2048
+  },
+  "backup": {
+    "enabled": true,
+    "retention_days": 30,
+    "backup_path": "data/backups"
+  }
+}

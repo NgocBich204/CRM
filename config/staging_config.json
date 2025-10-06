@@ -1,0 +1,38 @@
+{
+  "staging_tables": {
+    "stg_customers": {
+      "source": "customers",
+      "transformations": [
+        "add_audit_columns",
+        "standardize_phone", 
+        "standardize_email"
+      ],
+      "description": "Staging table cho customer data"
+    },
+    "stg_orders": {
+      "source": "orders",
+      "transformations": [
+        "add_audit_columns",
+        "parse_dates"
+      ],
+      "description": "Staging table cho order data"
+    },
+    "stg_products": {
+      "source": "products", 
+      "transformations": [
+        "add_audit_columns",
+        "standardize_categories"
+      ],
+      "description": "Staging table cho product data"
+    },
+    "stg_order_items": {
+      "source": "order_items",
+      "transformations": [
+        "add_audit_columns",
+        "parse_dates",
+        "calculate_totals"
+      ],
+      "description": "Staging table cho order items data"
+    }
+  }
+}

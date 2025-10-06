@@ -1,0 +1,44 @@
+{
+  "dimensions": {
+    "dim_customer": {
+      "source_table": "stg_customers",
+      "business_key": "customer_id",
+      "attributes": [
+        "customer_name", "email", "phone", "address",
+        "city", "country", "customer_segment", "registration_date"
+      ],
+      "scd_type": 2,
+      "description": "Customer dimension với SCD Type 2"
+    },
+    "dim_product": {
+      "source_table": "stg_products", 
+      "business_key": "product_id",
+      "attributes": [
+        "product_name", "category", "subcategory", 
+        "brand", "price", "cost", "description", "status"
+      ],
+      "scd_type": 2,
+      "description": "Product dimension với SCD Type 2"
+    },
+    "dim_date": {
+      "type": "generated",
+      "start_date": "2020-01-01",
+      "end_date": "2030-12-31",
+      "description": "Date dimension được generate tự động"
+    },
+    "dim_geography": {
+      "source_table": "stg_customers",
+      "business_key": ["city", "country"],
+      "attributes": ["city", "country", "region"],
+      "scd_type": 1,
+      "description": "Geography dimension từ customer data"
+    },
+    "dim_product_category": {
+      "source_table": "stg_products",
+      "business_key": "category",
+      "attributes": ["category", "category_description"],
+      "scd_type": 1,
+      "description": "Product category dimension"
+    }
+  }
+}
